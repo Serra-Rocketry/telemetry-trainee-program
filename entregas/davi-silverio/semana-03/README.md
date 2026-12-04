@@ -1,0 +1,4 @@
+- Configurar o ambiente no ESP32-C3 (Arduino IDE 2.x com suporte a ESP32 ou simulação no Wokwi)
+- Fazer o LED no GPIO 1 piscar a 1 Hz usando `pinMode()` e `digitalWrite()`
+- Conectar o sensor BMP280 no barramento I2C (`SDA=GPIO4`, `SCL=GPIO5`, `VCC=3.3V`, `GND=GND`) e executar o scan I2C (`0x76` ou `0x77`)
+- Ler altitude, temperatura e pressão com a biblioteca Adafruit BMP280 e enviar pela serial
